@@ -1,7 +1,7 @@
 ---
 name: setup-browser-cookies
 preamble-tier: 1
-version: 1.0.0
+version: 1.0.1
 description: |
   Import cookies from your real Chromium browser into the headless browse session.
   Opens an interactive picker UI where you select which cookie domains to import.
@@ -345,6 +345,19 @@ file you are allowed to edit in plan mode. The plan file review report is part o
 plan's living status.
 
 # Setup Browser Cookies
+
+## Purpose in plain English
+
+This skill helps you use the supported browser sign-in transfer to test pages that require an account.
+
+## How to explain the result
+
+For a client-facing explanation, use ordinary words and the requested format. Explain unfamiliar abbreviations. Name what each number counts and explain its practical meaning. Keep internal identifiers out of the explanation. Keep necessary technical details in the working steps and technical references.
+
+## Following the process
+
+Use the process below. Preserve its conditions, commands, checks, and approval rules. Use information the user already supplied. Follow the existing questions or stopping rules when required information is missing.
+
 
 Import logged-in sessions from your real Chromium browser into the headless browse session.
 

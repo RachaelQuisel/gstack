@@ -1,6 +1,6 @@
 ---
 name: freeze
-version: 0.1.0
+version: 1.1.0
 description: |
   Restrict file edits to a specific directory for the session. Blocks Edit and
   Write outside the allowed path. Use when debugging to prevent accidentally
@@ -27,6 +27,19 @@ sensitive: true
 ---
 
 # /freeze — Restrict Edits to a Directory
+
+## Purpose in plain English
+
+This skill helps you limit supported editing tools to a chosen folder during a development session.
+
+## How to explain the result
+
+For a client-facing explanation, use ordinary words and the requested format. Explain unfamiliar abbreviations. Name what each number counts and explain its practical meaning. Keep internal identifiers out of the explanation. Keep necessary technical details in the working steps and technical references.
+
+## Following the process
+
+Use the process below. Preserve its conditions, commands, checks, and approval rules. Use information the user already supplied. Follow the existing questions or stopping rules when required information is missing.
+
 
 Lock file edits to a specific directory. Any Edit or Write operation targeting
 a file outside the allowed path will be **blocked** (not just warned).

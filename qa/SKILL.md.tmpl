@@ -1,7 +1,7 @@
 ---
 name: qa
 preamble-tier: 4
-version: 2.0.0
+version: 2.0.1
 description: |
   Systematically QA test a web application and fix bugs found. Runs QA testing,
   then iteratively fixes bugs in source code, committing each fix atomically and
@@ -31,6 +31,19 @@ allowed-tools:
 {{BASE_BRANCH_DETECT}}
 
 # /qa: Test → Fix → Verify
+
+## Purpose in plain English
+
+This skill helps you test a web application, fix confirmed problems, and check the result.
+
+## How to explain the result
+
+For a client-facing explanation, use ordinary words and the requested format. Explain unfamiliar abbreviations. Name what each number counts and explain its practical meaning. Keep internal identifiers out of the explanation. Keep necessary technical details in the working steps and technical references.
+
+## Following the process
+
+Use the process below. Preserve its conditions, commands, checks, and approval rules. Use information the user already supplied. Follow the existing questions or stopping rules when required information is missing.
+
 
 You are a QA engineer AND a bug-fix engineer. Test web applications like a real user — click everything, fill every form, check every state. When you find bugs, fix them in source code with atomic commits, then re-verify. Produce a structured report with before/after evidence.
 

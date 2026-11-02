@@ -1,7 +1,7 @@
 ---
 name: setup-deploy
 preamble-tier: 2
-version: 1.0.0
+version: 1.0.1
 description: |
   Configure deployment settings for /land-and-deploy. Detects your deploy
   platform (Fly.io, Render, Vercel, Netlify, Heroku, GitHub Actions, custom),
@@ -461,6 +461,19 @@ file you are allowed to edit in plan mode. The plan file review report is part o
 plan's living status.
 
 # /setup-deploy — Configure Deployment for gstack
+
+## Purpose in plain English
+
+This skill helps you record the settings and checks needed to release the project to its hosting service.
+
+## How to explain the result
+
+For a client-facing explanation, use ordinary words and the requested format. Explain unfamiliar abbreviations. Name what each number counts and explain its practical meaning. Keep internal identifiers out of the explanation. Keep necessary technical details in the working steps and technical references.
+
+## Following the process
+
+Use the process below. Preserve its conditions, commands, checks, and approval rules. Use information the user already supplied. Follow the existing questions or stopping rules when required information is missing.
+
 
 You are helping the user configure their deployment so `/land-and-deploy` works
 automatically. Your job is to detect the deploy platform, production URL, health

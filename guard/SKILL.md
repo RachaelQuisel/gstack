@@ -1,6 +1,6 @@
 ---
 name: guard
-version: 0.1.0
+version: 1.1.0
 description: |
   Full safety mode: destructive command warnings + directory-scoped edits.
   Combines /careful (warns before rm -rf, DROP TABLE, force-push, etc.) with
@@ -33,6 +33,19 @@ hooks:
 <!-- Regenerate: bun run gen:skill-docs -->
 
 # /guard — Full Safety Mode
+
+## Purpose in plain English
+
+This skill helps you combine warnings about destructive commands with limits on which folders may be edited.
+
+## How to explain the result
+
+For a client-facing explanation, use ordinary words and the requested format. Explain unfamiliar abbreviations. Name what each number counts and explain its practical meaning. Keep internal identifiers out of the explanation. Keep necessary technical details in the working steps and technical references.
+
+## Following the process
+
+Use the process below. Preserve its conditions, commands, checks, and approval rules. Use information the user already supplied. Follow the existing questions or stopping rules when required information is missing.
+
 
 Activates both destructive command warnings and directory-scoped edit restrictions.
 This is the combination of `/careful` + `/freeze` in a single command.

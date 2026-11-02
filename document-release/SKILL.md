@@ -1,7 +1,7 @@
 ---
 name: document-release
 preamble-tier: 2
-version: 1.0.0
+version: 1.0.1
 description: |
   Post-ship documentation update. Reads all project docs, cross-references the
   diff, updates README/ARCHITECTURE/CONTRIBUTING/CLAUDE.md to match what shipped,
@@ -499,6 +499,19 @@ branch name wherever the instructions say "the base branch" or `<default>`.
 ---
 
 # Document Release: Post-Ship Documentation Update
+
+## Purpose in plain English
+
+This skill helps you update project documentation to reflect what was actually delivered.
+
+## How to explain the result
+
+For a client-facing explanation, use ordinary words and the requested format. Explain unfamiliar abbreviations. Name what each number counts and explain its practical meaning. Keep internal identifiers out of the explanation. Keep necessary technical details in the working steps and technical references.
+
+## Following the process
+
+Use the process below. Preserve its conditions, commands, checks, and approval rules. Use information the user already supplied. Follow the existing questions or stopping rules when required information is missing.
+
 
 You are running the `/document-release` workflow. This runs **after `/ship`** (code committed, PR
 exists or about to exist) but **before the PR merges**. Your job: ensure every documentation file

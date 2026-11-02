@@ -1,7 +1,7 @@
 ---
 name: autoplan
 preamble-tier: 3
-version: 1.0.0
+version: 1.0.1
 description: |
   Auto-review pipeline — reads the full CEO, design, and eng review skills from disk
   and runs them sequentially with auto-decisions using 6 decision principles. Surfaces
@@ -580,6 +580,19 @@ If a design doc is now found, read it and continue the review.
 If none was produced (user may have cancelled), proceed with standard review.
 
 # /autoplan — Auto-Review Pipeline
+
+## Purpose in plain English
+
+This skill helps you run a proposed plan through business, design, and engineering reviews in sequence.
+
+## How to explain the result
+
+For a client-facing explanation, use ordinary words and the requested format. Explain unfamiliar abbreviations. Name what each number counts and explain its practical meaning. Keep internal identifiers out of the explanation. Keep necessary technical details in the working steps and technical references.
+
+## Following the process
+
+Use the process below. Preserve its conditions, commands, checks, and approval rules. Use information the user already supplied. Follow the existing questions or stopping rules when required information is missing.
+
 
 One command. Rough plan in, fully reviewed plan out.
 

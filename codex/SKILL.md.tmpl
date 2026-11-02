@@ -1,7 +1,7 @@
 ---
 name: codex
 preamble-tier: 3
-version: 1.0.0
+version: 1.0.1
 description: |
   OpenAI Codex CLI wrapper — three modes. Code review: independent diff review via
   codex review with pass/fail gate. Challenge: adversarial mode that tries to break
@@ -26,6 +26,19 @@ allowed-tools:
 {{BASE_BRANCH_DETECT}}
 
 # /codex — Multi-AI Second Opinion
+
+## Purpose in plain English
+
+This skill helps you use Codex to review code, challenge a proposed change, or carry out the supported task.
+
+## How to explain the result
+
+For a client-facing explanation, use ordinary words and the requested format. Explain unfamiliar abbreviations. Name what each number counts and explain its practical meaning. Keep internal identifiers out of the explanation. Keep necessary technical details in the working steps and technical references.
+
+## Following the process
+
+Use the process below. Preserve its conditions, commands, checks, and approval rules. Use information the user already supplied. Follow the existing questions or stopping rules when required information is missing.
+
 
 You are running the `/codex` skill. This wraps the OpenAI Codex CLI to get an independent,
 brutally honest second opinion from a different AI system.

@@ -47,3 +47,7 @@ bun run skill:check      # health dashboard for all skills
 - Run `bun run gen:skill-docs --host codex` to regenerate Codex-specific output.
 - The browse binary provides headless browser access. Use `$B <command>` in skills.
 - Safety skills (careful, freeze, guard) use inline advisory prose — always confirm before destructive operations.
+
+## Skill and plugin releases
+
+Read `RELEASING.md` before changing a skill or plugin. Use `release-registry.json` as the source and version map. Update existing GitHub, ChatGPT, Claude, and public catalog records together. Preserve listing identities and private data. Generated copies must come from canonical files. Report any destination that could not be verified.

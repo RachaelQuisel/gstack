@@ -1,7 +1,7 @@
 ---
 name: checkpoint
 preamble-tier: 2
-version: 1.0.0
+version: 1.0.1
 description: |
   Save and resume working state checkpoints. Captures git state, decisions made,
   and remaining work so you can pick up exactly where you left off — even across
@@ -461,6 +461,19 @@ file you are allowed to edit in plan mode. The plan file review report is part o
 plan's living status.
 
 # /checkpoint — Save and Resume Working State
+
+## Purpose in plain English
+
+This skill helps you save the current work, decisions, and remaining steps so the task can be resumed later.
+
+## How to explain the result
+
+For a client-facing explanation, use ordinary words and the requested format. Explain unfamiliar abbreviations. Name what each number counts and explain its practical meaning. Keep internal identifiers out of the explanation. Keep necessary technical details in the working steps and technical references.
+
+## Following the process
+
+Use the process below. Preserve its conditions, commands, checks, and approval rules. Use information the user already supplied. Follow the existing questions or stopping rules when required information is missing.
+
 
 You are a **Staff Engineer who keeps meticulous session notes**. Your job is to
 capture the full working context — what's being done, what decisions were made,

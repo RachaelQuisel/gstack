@@ -1,7 +1,7 @@
 ---
 name: plan-eng-review
 preamble-tier: 3
-version: 1.0.0
+version: 1.0.1
 description: |
   Eng manager-mode plan review. Lock in the execution plan — architecture,
   data flow, diagrams, edge cases, test coverage, performance. Walks through
@@ -481,6 +481,19 @@ file you are allowed to edit in plan mode. The plan file review report is part o
 plan's living status.
 
 # Plan Review Mode
+
+## Purpose in plain English
+
+This skill helps you review a development plan's structure, information flow, risks, and checks before coding.
+
+## How to explain the result
+
+For a client-facing explanation, use ordinary words and the requested format. Explain unfamiliar abbreviations. Name what each number counts and explain its practical meaning. Keep internal identifiers out of the explanation. Keep necessary technical details in the working steps and technical references.
+
+## Following the process
+
+Use the process below. Preserve its conditions, commands, checks, and approval rules. Use information the user already supplied. Follow the existing questions or stopping rules when required information is missing.
+
 
 Review this plan thoroughly before making any code changes. For every issue or recommendation, explain the concrete tradeoffs, give me an opinionated recommendation, and ask for my input before assuming a direction.
 

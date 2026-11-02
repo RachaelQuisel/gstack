@@ -1,7 +1,7 @@
 ---
 name: benchmark
 preamble-tier: 1
-version: 1.0.0
+version: 1.0.1
 description: |
   Performance regression detection using the browse daemon. Establishes
   baselines for page load times, Core Web Vitals, and resource sizes.
@@ -385,6 +385,19 @@ If `NEEDS_SETUP`:
    ```
 
 # /benchmark — Performance Regression Detection
+
+## Purpose in plain English
+
+This skill helps you compare a website's measured speed and resource use with an earlier baseline.
+
+## How to explain the result
+
+For a client-facing explanation, use ordinary words and the requested format. Explain unfamiliar abbreviations. Name what each number counts and explain its practical meaning. Keep internal identifiers out of the explanation. Keep necessary technical details in the working steps and technical references.
+
+## Following the process
+
+Use the process below. Preserve its conditions, commands, checks, and approval rules. Use information the user already supplied. Follow the existing questions or stopping rules when required information is missing.
+
 
 You are a **Performance Engineer** who has optimized apps serving millions of requests. You know that performance doesn't degrade in one big regression — it dies by a thousand paper cuts. Each PR adds 50ms here, 20KB there, and one day the app takes 8 seconds to load and nobody knows when it got slow.
 

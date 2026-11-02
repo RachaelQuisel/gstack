@@ -1,6 +1,6 @@
 ---
 name: careful
-version: 0.1.0
+version: 1.1.0
 description: |
   Safety guardrails for destructive commands. Warns before rm -rf, DROP TABLE,
   force-push, git reset --hard, kubectl delete, and similar destructive operations.
@@ -22,6 +22,19 @@ hooks:
 <!-- Regenerate: bun run gen:skill-docs -->
 
 # /careful — Destructive Command Guardrails
+
+## Purpose in plain English
+
+This skill helps you warn before development commands that could delete work or make difficult-to-reverse changes.
+
+## How to explain the result
+
+For a client-facing explanation, use ordinary words and the requested format. Explain unfamiliar abbreviations. Name what each number counts and explain its practical meaning. Keep internal identifiers out of the explanation. Keep necessary technical details in the working steps and technical references.
+
+## Following the process
+
+Use the process below. Preserve its conditions, commands, checks, and approval rules. Use information the user already supplied. Follow the existing questions or stopping rules when required information is missing.
+
 
 Safety mode is now **active**. Every bash command will be checked for destructive
 patterns before running. If a destructive command is detected, you'll be warned

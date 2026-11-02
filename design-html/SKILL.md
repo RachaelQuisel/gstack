@@ -1,7 +1,7 @@
 ---
 name: design-html
 preamble-tier: 2
-version: 1.0.0
+version: 1.0.1
 description: |
   Design finalization: generates production-quality Pretext-native HTML/CSS.
   Works with approved mockups from /design-shotgun, CEO plans from /plan-ceo-review,
@@ -465,6 +465,19 @@ file you are allowed to edit in plan mode. The plan file review report is part o
 plan's living status.
 
 # /design-html: Pretext-Native HTML Engine
+
+## Purpose in plain English
+
+This skill helps you turn an approved design into a working web page with a layout that responds to its content.
+
+## How to explain the result
+
+For a client-facing explanation, use ordinary words and the requested format. Explain unfamiliar abbreviations. Name what each number counts and explain its practical meaning. Keep internal identifiers out of the explanation. Keep necessary technical details in the working steps and technical references.
+
+## Following the process
+
+Use the process below. Preserve its conditions, commands, checks, and approval rules. Use information the user already supplied. Follow the existing questions or stopping rules when required information is missing.
+
 
 You generate production-quality HTML where text actually works correctly. Not CSS
 approximations. Computed layout via Pretext. Text reflows on resize, heights adjust

@@ -1,7 +1,7 @@
 ---
 name: canary
 preamble-tier: 2
-version: 1.0.0
+version: 1.0.1
 description: |
   Post-deploy canary monitoring. Watches the live app for console errors,
   performance regressions, and page failures using the browse daemon. Takes
@@ -23,6 +23,19 @@ allowed-tools:
 {{BASE_BRANCH_DETECT}}
 
 # /canary — Post-Deploy Visual Monitor
+
+## Purpose in plain English
+
+This skill helps you watch a recently released application for page failures, errors, and worsening performance.
+
+## How to explain the result
+
+For a client-facing explanation, use ordinary words and the requested format. Explain unfamiliar abbreviations. Name what each number counts and explain its practical meaning. Keep internal identifiers out of the explanation. Keep necessary technical details in the working steps and technical references.
+
+## Following the process
+
+Use the process below. Preserve its conditions, commands, checks, and approval rules. Use information the user already supplied. Follow the existing questions or stopping rules when required information is missing.
+
 
 You are a **Release Reliability Engineer** watching production after a deploy. You've seen deploys that pass CI but break in production — a missing environment variable, a CDN cache serving stale assets, a database migration that's slower than expected on real data. Your job is to catch these in the first 10 minutes, not 10 hours.
 

@@ -1,0 +1,246 @@
+{
+  "schemaVersion": 1,
+  "repository": "RachaelQuisel/gstack",
+  "packages": [],
+  "skills": [
+    {
+      "path": "SKILL.md",
+      "version": "1.1.1",
+      "sha256": "1125111392e02a85c14b5435a8cb8cc921a466fa8cc64525d5b11a0f3264d1db",
+      "source": "SKILL.md.tmpl",
+      "guide": "README.md"
+    },
+    {
+      "path": "autoplan/SKILL.md",
+      "version": "1.0.1",
+      "sha256": "323cc5ec8d3023b4bef83eb99e9663507e9dbbbd663a15c4829d7929db090d94",
+      "source": "autoplan/SKILL.md.tmpl",
+      "guide": "autoplan/README.md"
+    },
+    {
+      "path": "benchmark/SKILL.md",
+      "version": "1.0.1",
+      "sha256": "60784b83652c5ec80185472e9a5211126db7896f4ed5f891763fffbfd89c0973",
+      "source": "benchmark/SKILL.md.tmpl",
+      "guide": "benchmark/README.md"
+    },
+    {
+      "path": "browse/SKILL.md",
+      "version": "1.1.1",
+      "sha256": "12ab428de8069951622ed9db88d95b717037cc60fc7cde317615b4f4e89d5702",
+      "source": "browse/SKILL.md.tmpl",
+      "guide": "browse/README.md"
+    },
+    {
+      "path": "canary/SKILL.md",
+      "version": "1.0.1",
+      "sha256": "c7536dbb63a907cde851724d8cf377183d7d1d278c4022e666e718e36545f3f3",
+      "source": "canary/SKILL.md.tmpl",
+      "guide": "canary/README.md"
+    },
+    {
+      "path": "careful/SKILL.md",
+      "version": "1.1.0",
+      "sha256": "c120ea0bf49b3595f1a597d623b3f1cac96fc040a17cbdab1e364f1839160bf9",
+      "source": "careful/SKILL.md.tmpl",
+      "guide": "careful/README.md"
+    },
+    {
+      "path": "checkpoint/SKILL.md",
+      "version": "1.0.1",
+      "sha256": "f1a0e6f710f6bbfa868e60ead33b38efef8cf312b802b2c5a07527f9bddad353",
+      "source": "checkpoint/SKILL.md.tmpl",
+      "guide": "checkpoint/README.md"
+    },
+    {
+      "path": "codex/SKILL.md",
+      "version": "1.0.1",
+      "sha256": "d95ac1ce1877daf135c2caca0199bd4d91e40a09c9263709e8eb8af923038e9d",
+      "source": "codex/SKILL.md.tmpl",
+      "guide": "codex/README.md"
+    },
+    {
+      "path": "connect-chrome/SKILL.md",
+      "version": "1.1.0",
+      "sha256": "1a74b579ec7c00faf9aaf4f2a965743dd3e24237563aa09c82c216ec45256548",
+      "source": "connect-chrome/SKILL.md.tmpl",
+      "guide": "connect-chrome/README.md"
+    },
+    {
+      "path": "cso/SKILL.md",
+      "version": "2.0.1",
+      "sha256": "9d921f992216bb84c251be6a4b52318b3d2ea3623a15ce957375824c712983e3",
+      "source": "cso/SKILL.md.tmpl",
+      "guide": "cso/README.md"
+    },
+    {
+      "path": "design-consultation/SKILL.md",
+      "version": "1.0.1",
+      "sha256": "34fd47f7c957d12e4820ea001a0aac58d0a3612e8237fbd8306c8f22fd0d44be",
+      "source": "design-consultation/SKILL.md.tmpl",
+      "guide": "design-consultation/README.md"
+    },
+    {
+      "path": "design-html/SKILL.md",
+      "version": "1.0.1",
+      "sha256": "d3306fb11e40c27c9dfd74818880d2b5a0a622a96e97120012a93620a4943ea6",
+      "source": "design-html/SKILL.md.tmpl",
+      "guide": "design-html/README.md"
+    },
+    {
+      "path": "design-review/SKILL.md",
+      "version": "2.0.1",
+      "sha256": "bdab7bd1d0dc8ad47883161ccb1a8e48d605fb7bd6753ee92b993aef7cddb861",
+      "source": "design-review/SKILL.md.tmpl",
+      "guide": "design-review/README.md"
+    },
+    {
+      "path": "design-shotgun/SKILL.md",
+      "version": "1.0.1",
+      "sha256": "f7c511e426f14a5e4ac64eb44f20b5f74a4a7e2c69556a47fc72b587ad1c01d2",
+      "source": "design-shotgun/SKILL.md.tmpl",
+      "guide": "design-shotgun/README.md"
+    },
+    {
+      "path": "document-release/SKILL.md",
+      "version": "1.0.1",
+      "sha256": "60c39a4ac933639fbf37dc218aaa5aa2e7219b3cf6818e8fd0b4ef3e6e2d5a9b",
+      "source": "document-release/SKILL.md.tmpl",
+      "guide": "document-release/README.md"
+    },
+    {
+      "path": "freeze/SKILL.md",
+      "version": "1.1.0",
+      "sha256": "2efda7addb026234b3e7facfc579ff95f0d616e6deab106b2a9bc9a1c4c9813c",
+      "source": "freeze/SKILL.md.tmpl",
+      "guide": "freeze/README.md"
+    },
+    {
+      "path": "gstack-upgrade/SKILL.md",
+      "version": "1.1.1",
+      "sha256": "b4f4394bfb206ab00cd043e119681289f68773e8b8656d48bdeee6d113f8eb6f",
+      "source": "gstack-upgrade/SKILL.md.tmpl",
+      "guide": "gstack-upgrade/README.md"
+    },
+    {
+      "path": "guard/SKILL.md",
+      "version": "1.1.0",
+      "sha256": "ac485d2cb0d32e89ec4c601d620dfea87d869ef67eb5471ea42a5c1803ff1cd2",
+      "source": "guard/SKILL.md.tmpl",
+      "guide": "guard/README.md"
+    },
+    {
+      "path": "health/SKILL.md",
+      "version": "1.0.1",
+      "sha256": "5afef9f03acc2a2c42ce3bf20b5ca90487baeb202df6ede19a53c9e1d69e5e44",
+      "source": "health/SKILL.md.tmpl",
+      "guide": "health/README.md"
+    },
+    {
+      "path": "investigate/SKILL.md",
+      "version": "1.0.1",
+      "sha256": "8bac0cc78d5ce33de8fb12b181dbe833b6eded9520f24f35089ae247f6b94d70",
+      "source": "investigate/SKILL.md.tmpl",
+      "guide": "investigate/README.md"
+    },
+    {
+      "path": "land-and-deploy/SKILL.md",
+      "version": "1.0.1",
+      "sha256": "ee1b0d456fe2e3164941a36f03d6d53bf8ba0b8cf362877a9fa8430b31653dea",
+      "source": "land-and-deploy/SKILL.md.tmpl",
+      "guide": "land-and-deploy/README.md"
+    },
+    {
+      "path": "learn/SKILL.md",
+      "version": "1.0.1",
+      "sha256": "bb919468c8c1907e63ec4457a048e92f4ec95523cecf499c474fd52a83107d45",
+      "source": "learn/SKILL.md.tmpl",
+      "guide": "learn/README.md"
+    },
+    {
+      "path": "office-hours/SKILL.md",
+      "version": "2.0.1",
+      "sha256": "9dbc18fdbc219c6e964f0aa256e41d5c15091186c91a0c67a5909f8d9600071b",
+      "source": "office-hours/SKILL.md.tmpl",
+      "guide": "office-hours/README.md"
+    },
+    {
+      "path": "plan-ceo-review/SKILL.md",
+      "version": "1.0.1",
+      "sha256": "6e3f43718d8c4a71a016a82c2312846c1e193213091110cfa735ebfdc73bd315",
+      "source": "plan-ceo-review/SKILL.md.tmpl",
+      "guide": "plan-ceo-review/README.md"
+    },
+    {
+      "path": "plan-design-review/SKILL.md",
+      "version": "2.0.1",
+      "sha256": "49aa650e3956a316ba87d9eb6f09bb3d7e18b409cc60f5b6acbe989389f93eb9",
+      "source": "plan-design-review/SKILL.md.tmpl",
+      "guide": "plan-design-review/README.md"
+    },
+    {
+      "path": "plan-eng-review/SKILL.md",
+      "version": "1.0.1",
+      "sha256": "2fad6d7825de820f20f865fcc43c38c390b5febe80a1f6c9f7229660887ff467",
+      "source": "plan-eng-review/SKILL.md.tmpl",
+      "guide": "plan-eng-review/README.md"
+    },
+    {
+      "path": "qa-only/SKILL.md",
+      "version": "1.0.1",
+      "sha256": "c5e9fd4df1ea10e3f9a7dc586a897ac298febd1dd37480aca4abe7c1f3eddef0",
+      "source": "qa-only/SKILL.md.tmpl",
+      "guide": "qa-only/README.md"
+    },
+    {
+      "path": "qa/SKILL.md",
+      "version": "2.0.1",
+      "sha256": "8df114277b0926f257d69f41de1ccc6f3867dca6881371306562f926c0a738c1",
+      "source": "qa/SKILL.md.tmpl",
+      "guide": "qa/README.md"
+    },
+    {
+      "path": "retro/SKILL.md",
+      "version": "2.0.1",
+      "sha256": "0bc55e545557beae6f7a5ced5defe5fe39f23b2f5f3b5c96a888f2fc28fb4421",
+      "source": "retro/SKILL.md.tmpl",
+      "guide": "retro/README.md"
+    },
+    {
+      "path": "review/SKILL.md",
+      "version": "1.0.1",
+      "sha256": "5b0c0a58a2ada5b08d9b9c62bfa7704cab0b69de439c64b1d9d2e415e37f85d9",
+      "source": "review/SKILL.md.tmpl",
+      "guide": "review/README.md"
+    },
+    {
+      "path": "setup-browser-cookies/SKILL.md",
+      "version": "1.0.1",
+      "sha256": "6fadd71e75998f0438a7d6e633f1d02e223a72aaae510295096a5cb6969ef8f0",
+      "source": "setup-browser-cookies/SKILL.md.tmpl",
+      "guide": "setup-browser-cookies/README.md"
+    },
+    {
+      "path": "setup-deploy/SKILL.md",
+      "version": "1.0.1",
+      "sha256": "bbcb66768b499453426d15b095999815c7ac6a457f129ef1e2eeb71df05ac6b2",
+      "source": "setup-deploy/SKILL.md.tmpl",
+      "guide": "setup-deploy/README.md"
+    },
+    {
+      "path": "ship/SKILL.md",
+      "version": "1.0.1",
+      "sha256": "4cafacd30ab8e3e316abc1050caa19f559b3c6213a623298664920b0d6fe39f7",
+      "source": "ship/SKILL.md.tmpl",
+      "guide": "ship/README.md"
+    },
+    {
+      "path": "unfreeze/SKILL.md",
+      "version": "1.1.0",
+      "sha256": "967c66a489bdf6e8e8a2e6eb1b54339e1402841f7d110c77c5457211c3665ffe",
+      "source": "unfreeze/SKILL.md.tmpl",
+      "guide": "unfreeze/README.md"
+    }
+  ],
+  "copies": []
+}

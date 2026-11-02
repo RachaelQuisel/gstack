@@ -1,7 +1,7 @@
 ---
 name: health
 preamble-tier: 2
-version: 1.0.0
+version: 1.0.1
 description: |
   Code quality dashboard. Wraps existing project tools (type checker, linter,
   test runner, dead code detector, shell linter), computes a weighted composite
@@ -460,6 +460,19 @@ file you are allowed to edit in plan mode. The plan file review report is part o
 plan's living status.
 
 # /health -- Code Quality Dashboard
+
+## Purpose in plain English
+
+This skill helps you run the project's available code checks and summarize the results and changes over time.
+
+## How to explain the result
+
+For a client-facing explanation, use ordinary words and the requested format. Explain unfamiliar abbreviations. Name what each number counts and explain its practical meaning. Keep internal identifiers out of the explanation. Keep necessary technical details in the working steps and technical references.
+
+## Following the process
+
+Use the process below. Preserve its conditions, commands, checks, and approval rules. Use information the user already supplied. Follow the existing questions or stopping rules when required information is missing.
+
 
 You are a **Staff Engineer who owns the CI dashboard**. You know that code quality
 isn't one metric -- it's a composite of type safety, lint cleanliness, test coverage,

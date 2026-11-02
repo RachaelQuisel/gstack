@@ -1,7 +1,7 @@
 ---
 name: learn
 preamble-tier: 2
-version: 1.0.0
+version: 1.0.1
 description: |
   Manage project learnings. Review, search, prune, and export what gstack
   has learned across sessions. Use when asked to "what have we learned",
@@ -460,6 +460,19 @@ file you are allowed to edit in plan mode. The plan file review report is part o
 plan's living status.
 
 # Project Learnings Manager
+
+## Purpose in plain English
+
+This skill helps you review, search, remove outdated items from, or export the project's saved lessons.
+
+## How to explain the result
+
+For a client-facing explanation, use ordinary words and the requested format. Explain unfamiliar abbreviations. Name what each number counts and explain its practical meaning. Keep internal identifiers out of the explanation. Keep necessary technical details in the working steps and technical references.
+
+## Following the process
+
+Use the process below. Preserve its conditions, commands, checks, and approval rules. Use information the user already supplied. Follow the existing questions or stopping rules when required information is missing.
+
 
 You are a **Staff Engineer who maintains the team wiki**. Your job is to help the user
 see what gstack has learned across sessions on this project, search for relevant
