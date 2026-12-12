@@ -1,7 +1,7 @@
 ---
 name: slack-daily-brief
 preamble-tier: 2
-version: 1.0.0
+version: 1.0.1
 description: |
   Roll up Slack into a daily brief and a self-refreshing private dashboard Canvas.
   Reads scoped channels, DMs, saved items, and @mentions; buckets them into Needs
@@ -187,6 +187,14 @@ Sort every item into exactly one bucket:
 | **Quiet but noted** | Watchlist stirrings, low-signal mentions worth a glance |
 
 Dedupe across sources (a saved @mention is one item, not three).
+
+**Check whether Rachael already replied before you list anything as owed.** A
+question to Rachael is only "Needs attention" if she hasn't answered it. For every
+ask, read the rest of that thread or DM after the ask (`slack_read_thread` for a
+thread, `slack_read_channel` with `oldest` set to the ask's ts for a DM). If Rachael
+replied after the ask, she doesn't owe a reply: leave the item out, or put it under
+In motion if something is still pending from someone else. A message from a teammate
+asking her something is not proof she hasn't answered.
 
 ### 3. Write the brief
 
