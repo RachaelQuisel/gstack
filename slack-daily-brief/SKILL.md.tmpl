@@ -1,7 +1,7 @@
 ---
 name: slack-daily-brief
 preamble-tier: 2
-version: 1.0.1
+version: 1.1.0
 description: |
   Roll up Slack into a daily brief and a self-refreshing private dashboard Canvas.
   Reads scoped channels, DMs, saved items, and @mentions; buckets them into Needs
@@ -175,6 +175,28 @@ printf '%s.000000\n' "$(( $(date +%s) - 86400 ))"
   captures both sides, not just the parent message.
 - Skip exclusions. For watchlist entries, only surface if there is fresh activity.
 
+### 1b. Find the client fires first
+
+The most important items are the ones a client has flagged as on fire. Look for them
+before anything else, across every client in `scope.json` → `client_fire_sources`:
+
+- **Sharing portal submissions** (the client's Canvas sharing portal, Airtable Labs).
+  Read each client's portal table with the Airtable connector, read-only. Read the
+  table's field list fresh each run; don't guess field names. Every submission whose
+  status isn't done or resolved is open, however old it is. Rank High priority and
+  Red Flag submissions first.
+- **The client's shared Slack channel** (`sc_…`), plus the internal huddle. Read
+  threads in detailed mode, so replies aren't missed.
+- **Repeats.** Group items that ask for the same thing (the same board, report or
+  bug) across the portal, the shared channel and meeting notes. An ask the client
+  has made two or more times is a fire. Say how many times and where, for example
+  "portal twice and Slack once".
+- **Urgency words** from the client: priority, urgent, asap, blocking, "can't build
+  on it", or a deadline they named.
+
+Apply the reply check from step 2 to each fire. If Rachael answered the latest ask in
+the thread, it isn't waiting on her.
+
 ### 2. Bucket everything
 
 Sort every item into exactly one bucket:
@@ -187,6 +209,14 @@ Sort every item into exactly one bucket:
 | **Quiet but noted** | Watchlist stirrings, low-signal mentions worth a glance |
 
 Dedupe across sources (a saved @mention is one item, not three).
+
+**Lead Needs attention with the client fires from step 1b**, each tagged :fire:,
+before any internal ask. A teammate's question or Rachael's own to-do never outranks
+an open client fire.
+
+**Never surface anything in `scope.json` → `suppress`.** Rachael dismissed those
+topics. Leave them out of every bucket, even when a new message or post raises them
+again, until she removes the entry herself.
 
 **Check whether Rachael already replied before you list anything as owed.** A
 question to Rachael is only "Needs attention" if she hasn't answered it. For every
